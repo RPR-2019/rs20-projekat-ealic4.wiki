@@ -21,7 +21,14 @@ Ako želite da se neka stavka iz prethodnog objašnjenja dodatno pojasni kako ć
 
 Lijep pozdrav.
 
+-------------------------------------------------------------------------------------------
 
+Poštovana,
+
+ideja i funkcionalnosti koje ste naveli su odlične. Ono što bih volio da ova aplikacija ima jeste funkcionalnost prikaza statističkih podataka za neki dan, sedmicu i mjesec. Također, poželjno je da aplikacija u ovom dijelu pruža funkcionalnost filtriranja i sortiranja podataka. Sve ove podatke je potrebno exportovati u neke formate tekstualne koje čovjek može čitati, ali ne nužno razumjeti. Osim exporta, potrebno je da se mogu importovati podaci koji su exportovani. Ovo je potrebno kada prebacujemo podatke sa jednog računara na drugi.
+
+Srdačan pozdrav,
+Tarik Sijerčić
 
 
 
